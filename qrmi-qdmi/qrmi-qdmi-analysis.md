@@ -87,6 +87,9 @@ companion document [`qrmi-qdmi-resolution.md`](./qrmi-qdmi-resolution.md).
 This document records what was observed. The resolution records what should
 follow from it.
 
+**Reproduction:** how the comparison is run, step by step, is described in
+[`qrmi-qdmi-reproduction.md`](./qrmi-qdmi-reproduction.md).
+
 ## Comparison Axes
 
 This table defines the comparison axes. It describes what each axis means and
